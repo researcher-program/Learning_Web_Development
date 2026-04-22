@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> 
+        My First App | Website | Webpage || Arafat 
+    </title>
+</head>
+<body>
+  <h1 
+    id="message"
+    > Welcome To My First App | Website | Webpage || Arafat 
+  </h1>
+
+    <input type="text" id="nameInput" placeholder="Enter Your Name" aria-placeholder="text">
+
+    <button 
+    onclick="showName()"
+    > Submit 
+    </button>
+    <button 
+    onclick="deletion()"
+    > Reset 
+    </button>
+
+    <script>
+        function showName(){
+           let name = document.getElementById("nameInput").value;
+            document.getElementById("message").textContent = " Hello, " + name;
+        }
+        function deletion(){
+           let name = document.getElementById("nameInput").value = "";
+           /*
+             document.getElementById("message").textContent = " Hello, " + name;
+             */
+        }
+    </script>
+</body>
+</html>

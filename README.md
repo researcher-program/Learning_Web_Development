@@ -1,0 +1,2 @@
+# Learning Web Development
+> This repository contains my notes and projects related to learning web development. It includes various topics such as HTML, CSS, JavaScript, and frameworks like React and Angular. I will be updating this repository regularly as I learn new concepts and work on different projects.
