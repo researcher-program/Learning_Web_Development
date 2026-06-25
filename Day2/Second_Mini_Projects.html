@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Styled App | Website </title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        h1{
+            color: blue;
+        }
+
+         input {
+      padding: 10px;
+      margin: 10px;
+    }
+
+    button{
+        padding: 10px 20px;
+        background-color: black;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    button:hover{
+        /*
+        cursor: pointer;
+        */
+      background-color: gold;
+      color: red;
+    }
+    </style>
+</head>
+<body>
+    <h1 id="message"> Welcome ! </h1>
+     <input type="text" id="nameInput" placeholder="Enter your name">
+
+     <button onclick="showName()"> Submit </button>
+
+     <script>
+        function showName(){
+            let name = document.getElementById("nameInput").value;
+
+            if (name === "") {
+        document.getElementById("message").textContent = " Please Enter Your Name !";
+      } else {
+        document.getElementById("message").textContent = /*" Hello, " + name; */ `Hello, ${name} !`;
+        
+      }
+        }
+      
+    </script>  
+</body>
+</html>

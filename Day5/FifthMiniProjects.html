@@ -1,0 +1,92 @@
+
+<!-- Advanced DOM + TODO App 📝🔥 -->
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>TODO App</title>
+  <style>
+    body {
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  margin-top: 10px;
+}
+
+h1
+{
+    color: blue;
+}
+
+input 
+{
+    padding: 10px;
+    margin: 10px;
+}
+
+li {
+  margin: 10px;
+}
+
+button {
+  padding: 10px 20px;
+    background-color: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+   /*  <!-- margin: 5px; --> */
+  margin-left: 10px;
+}
+
+button:hover
+{
+     /*
+     cursor: pointer;
+    */
+    background-color: gold;
+    color: red;
+}
+
+p{
+    background-color: gray;
+    color: blue;
+}
+
+  </style>
+</head>
+<body>
+
+  <h1>TODO LIST</h1>
+
+  <input type="text" id="taskInput" placeholder="Enter task">
+  <button onclick="addTask()">Add</button>
+
+  <ul id="taskList"></ul>
+
+  <script>
+    function addTask() {
+      let input = document.getElementById("taskInput");
+      let task = input.value;
+
+      if (task === "") return;
+
+      let li = document.createElement("li");
+      li.textContent = task;
+
+      // Delete button
+      let btn = document.createElement("button");
+      btn.textContent = "Delete";
+
+      btn.onclick = function() {
+        li.remove();
+      };
+
+      li.appendChild(btn);
+
+      document.getElementById("taskList").appendChild(li);
+
+      input.value = "";
+    }
+  </script>
+
+</body>
+</html>

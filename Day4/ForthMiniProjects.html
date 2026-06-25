@@ -1,0 +1,93 @@
+
+ <!-- DOM Manipulation & Events -->
+
+
+ <!DOCTYPE html>
+<html>
+<head>
+  <title>DOM App</title>
+
+  <style>
+    
+body
+{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin-top: 10px;
+}
+
+ h1
+{
+    color: blue;
+}
+
+input 
+{
+    padding: 10px;
+    margin: 10px;
+}
+
+button
+{
+    padding: 10px 20px;
+    background-color: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover
+{
+     /*
+     cursor: pointer;
+    */
+    background-color: gold;
+    color: red;
+}
+
+p{
+    background-color: gray;
+    color: blue;
+}
+  </style>
+
+</head>
+<body>
+
+  <h1 id="title">Hello</h1>
+
+  <input type="text" id="inputText" placeholder="Type something">
+
+  <br><br>
+
+  <button id="btn">Change</button>
+
+  <button 
+    onclick="deletion()"
+    > Reset 
+    </button>
+    
+
+  <script>
+    // <!-- Adding " DOM " -->
+    let button = document.getElementById("btn");
+
+    // <!-- Adding " Events " -->
+    button.addEventListener("click", function() {
+      let value = document.getElementById("inputText").value;
+
+      document.getElementById("title").textContent = value;
+
+      // <!-- Adding " Toggle Button(Dark/Light Mode) " -->
+      document.body.style.backgroundColor = "black";
+
+    });
+
+    function deletion(){
+           let name = document.getElementById("inputText").value = "";
+        }
+  </script>
+
+</body>
+</html>

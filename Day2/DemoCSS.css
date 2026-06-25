@@ -1,0 +1,36 @@
+
+/* External:
+Basic Styling (best way) */
+
+h1 {
+  color: green;
+  text-align: center;
+}
+
+button {
+  background-color: black;
+  color: white;
+  padding: 10px;
+}
+
+
+/* 
+Box Model (VERY IMPORTANT)
+*/
+
+div {
+  margin: 20px;
+  padding: 10px;
+  border: 2px solid black;
+}
+
+/* Flexbox (Layout Magic ✨) */
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* Used to align items horizontally & vertically */
+
+
